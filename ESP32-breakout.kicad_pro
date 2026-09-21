@@ -76,124 +76,7 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [
-        [
-          "clearance|96128800|111464199|1473c8e9-cf17-4fd5-ab05-b50fe6195c59|9dab8631-cd40-4510-a8e0-630a7615e1cf",
-          ""
-        ],
-        [
-          "clearance|96128800|111464199|6d727b20-cb1e-4343-8b6d-823416957467|9dab8631-cd40-4510-a8e0-630a7615e1cf",
-          ""
-        ],
-        [
-          "clearance|96176600|113423100|0947bde5-78bc-4f43-8d55-b0a229088359|efac3acf-2696-4a9b-b86c-5605f85c1b87",
-          ""
-        ],
-        [
-          "clearance|96176600|113423100|d64dee2d-a8d3-4c76-bd7a-fe46f8517d1b|efac3acf-2696-4a9b-b86c-5605f85c1b87",
-          ""
-        ],
-        [
-          "clearance|96555600|110378162|0f90235b-b1fb-436b-935f-d2b553903ed1|821f8942-d8dc-4b08-81ef-2620b0e86679",
-          ""
-        ],
-        [
-          "clearance|96603400|129168399|45103253-2e84-4640-8118-649748859583|777325e9-6877-45a4-946b-c2d58dff9b98",
-          ""
-        ],
-        [
-          "clearance|96603400|129168399|45103253-2e84-4640-8118-649748859583|a0ef2efb-ba63-4622-9682-7df212516b58",
-          ""
-        ],
-        [
-          "courtyards_overlap|100941276|94498762|b7551472-aea4-4817-b4e2-0e617e863b32|dc7a4913-3050-4459-857d-15179db4f4ea",
-          ""
-        ],
-        [
-          "courtyards_overlap|103837400|96818762|1a71ce2b-1a81-41b9-96db-7ad764c597ce|dc7a4913-3050-4459-857d-15179db4f4ea",
-          ""
-        ],
-        [
-          "courtyards_overlap|104523200|94498762|dc7a4913-3050-4459-857d-15179db4f4ea|e4eb0f34-2928-4e00-8993-141c489b2e0c",
-          ""
-        ],
-        [
-          "courtyards_overlap|87195000|97558762|dc7a4913-3050-4459-857d-15179db4f4ea|e6531273-4a1e-470b-baab-d5df19b62125",
-          ""
-        ],
-        [
-          "courtyards_overlap|87195000|99588200|9a776050-5ea7-4008-b83d-208af13101c8|dc7a4913-3050-4459-857d-15179db4f4ea",
-          ""
-        ],
-        [
-          "courtyards_overlap|93267000|113295000|25c5163c-7a50-4bbc-95dd-5fa404575570|8c6a9ccb-579e-4276-9277-1e55a3ee1a45",
-          ""
-        ],
-        [
-          "courtyards_overlap|98941800|87719600|12885b29-13e8-4afd-82fa-370dfada9a86|b7551472-aea4-4817-b4e2-0e617e863b32",
-          ""
-        ],
-        [
-          "hole_clearance|92990000|130642500|055a3cd4-1ba3-40d5-9590-21df81ab3616|eb5e70ce-df1a-47a4-90ef-91143ba9118b",
-          ""
-        ],
-        [
-          "hole_clearance|93190000|130642500|471d3ae4-46da-4ffa-9992-585917ad2479|eb5e70ce-df1a-47a4-90ef-91143ba9118b",
-          ""
-        ],
-        [
-          "hole_clearance|98590000|130642500|30965b03-6dfb-439c-9632-5f906fa6977f|83595a29-975f-4e01-b043-4efe59086a43",
-          ""
-        ],
-        [
-          "hole_clearance|98790000|130642500|821d65cd-71ea-4ac9-adc6-ae98ff276c49|83595a29-975f-4e01-b043-4efe59086a43",
-          ""
-        ],
-        [
-          "solder_mask_bridge|92990000|129492500|055a3cd4-1ba3-40d5-9590-21df81ab3616|471d3ae4-46da-4ffa-9992-585917ad2479",
-          ""
-        ],
-        [
-          "solder_mask_bridge|93790000|129492500|471d3ae4-46da-4ffa-9992-585917ad2479|ee9e36b0-647c-4a1b-bdc9-c90db9d9d9ac",
-          ""
-        ],
-        [
-          "solder_mask_bridge|94490000|129492500|f022131a-b1e7-4fcb-a0e3-630d68f9b427|ee9e36b0-647c-4a1b-bdc9-c90db9d9d9ac",
-          ""
-        ],
-        [
-          "solder_mask_bridge|94790000|129492500|f022131a-b1e7-4fcb-a0e3-630d68f9b427|aaa5e965-e782-4473-85cb-d384a40a83b6",
-          ""
-        ],
-        [
-          "solder_mask_bridge|95490000|129492500|a9bf152b-ddeb-4eea-baef-f31c9fcee25d|aaa5e965-e782-4473-85cb-d384a40a83b6",
-          ""
-        ],
-        [
-          "solder_mask_bridge|95790000|129492500|a9bf152b-ddeb-4eea-baef-f31c9fcee25d|6a9095a4-14c3-403e-b5fb-8a0cafa64adf",
-          ""
-        ],
-        [
-          "solder_mask_bridge|96290000|129492500|6a9095a4-14c3-403e-b5fb-8a0cafa64adf|548e4d2a-acdf-48ab-ad26-5296c9be97b8",
-          ""
-        ],
-        [
-          "solder_mask_bridge|96990000|129492500|bc15982d-a4f8-4f4d-af18-432804bcb190|548e4d2a-acdf-48ab-ad26-5296c9be97b8",
-          ""
-        ],
-        [
-          "solder_mask_bridge|97290000|129492500|bc15982d-a4f8-4f4d-af18-432804bcb190|95033da8-7ff9-426c-baa3-4755a4bf717e",
-          ""
-        ],
-        [
-          "solder_mask_bridge|97990000|129492500|30965b03-6dfb-439c-9632-5f906fa6977f|95033da8-7ff9-426c-baa3-4755a4bf717e",
-          ""
-        ],
-        [
-          "solder_mask_bridge|98790000|129492500|821d65cd-71ea-4ac9-adc6-ae98ff276c49|30965b03-6dfb-439c-9632-5f906fa6977f",
-          ""
-        ]
-      ],
+      "drc_exclusions": [],
       "meta": {
         "version": 2
       },
@@ -769,7 +652,7 @@
           "group_by": false,
           "label": "MANUFACTURER",
           "name": "MANUFACTURER",
-          "show": false
+          "show": true
         },
         {
           "group_by": false,
@@ -787,13 +670,13 @@
           "group_by": false,
           "label": "Manufacturer_Part_Number",
           "name": "Manufacturer_Part_Number",
-          "show": false
+          "show": true
         },
         {
           "group_by": false,
           "label": "Mouser Part Number",
           "name": "Mouser Part Number",
-          "show": false
+          "show": true
         },
         {
           "group_by": false,
@@ -829,7 +712,7 @@
           "group_by": false,
           "label": "Arrow Part Number",
           "name": "Arrow Part Number",
-          "show": false
+          "show": true
         },
         {
           "group_by": false,
@@ -841,6 +724,12 @@
           "group_by": false,
           "label": "#",
           "name": "${ITEM_NUMBER}",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Note",
+          "name": "Note",
           "show": false
         }
       ],
@@ -907,10 +796,6 @@
     [
       "90ccfd46-95bd-40a8-805c-7c565fe7b535",
       "ESP32-breakout"
-    ],
-    [
-      "f5553b95-eccd-492a-89bd-dc7f591b5430",
-      "VBUS Power"
     ]
   ],
   "text_variables": {},
