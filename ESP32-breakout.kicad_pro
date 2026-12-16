@@ -497,7 +497,7 @@
       "no_connect_dangling": "warning",
       "pin_not_connected": "error",
       "pin_not_driven": "error",
-      "pin_to_pin": "warning",
+      "pin_to_pin": "error",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
       "same_local_global_power": "warning",
@@ -527,10 +527,10 @@
     "classes": [
       {
         "bus_width": 12,
-        "clearance": 0.2,
-        "diff_pair_gap": 0.25,
+        "clearance": 0.15,
+        "diff_pair_gap": 0.2032,
         "diff_pair_via_gap": 0.25,
-        "diff_pair_width": 0.2,
+        "diff_pair_width": 0.15367,
         "line_style": 0,
         "microvia_diameter": 0.3,
         "microvia_drill": 0.1,
@@ -543,6 +543,24 @@
         "via_diameter": 0.6,
         "via_drill": 0.3,
         "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.1524,
+        "diff_pair_gap": 0.2032,
+        "diff_pair_width": 0.15367,
+        "line_style": 0,
+        "microvia_diameter": 0.1524,
+        "microvia_drill": 0.1524,
+        "name": "USB+",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.15367,
+        "tuning_profile": "",
+        "via_diameter": 0.1524,
+        "via_drill": 0.1524,
+        "wire_width": 6
       }
     ],
     "meta": {
@@ -552,8 +570,12 @@
     "netclass_assignments": {},
     "netclass_patterns": [
       {
-        "netclass": "Default",
-        "pattern": "GND"
+        "netclass": "USB+",
+        "pattern": "DP*"
+      },
+      {
+        "netclass": "USB+",
+        "pattern": "DN*"
       }
     ]
   },
@@ -751,7 +773,38 @@
       "dashed_lines_gap_length_ratio": 3.0,
       "default_line_thickness": 6.0,
       "default_text_size": 50.0,
-      "field_names": [],
+      "field_names": [
+        {
+          "name": "Descriptive Name",
+          "url": false,
+          "visible": false
+        },
+        {
+          "name": "Part Name",
+          "url": false,
+          "visible": false
+        },
+        {
+          "name": "Manufacturer Part Number",
+          "url": false,
+          "visible": false
+        },
+        {
+          "name": "Vendor",
+          "url": false,
+          "visible": false
+        },
+        {
+          "name": "Vendor Part Number",
+          "url": false,
+          "visible": false
+        },
+        {
+          "name": "Part Link",
+          "url": true,
+          "visible": false
+        }
+      ],
       "hop_over_size_choice": 0,
       "intersheets_ref_own_page": false,
       "intersheets_ref_prefix": "",
@@ -793,7 +846,7 @@
         "uuid": "90ccfd46-95bd-40a8-805c-7c565fe7b535"
       }
     ],
-    "used_designators": "#PWR1-5,#PWR21,#PWR23-27,#PWR34,A1,C16,C18,D4-5,D9,U4",
+    "used_designators": "#PWR1-5,#PWR21,#PWR23-27,#PWR34-38,#PWR41,A1,C4,C10-11,C16,C18,D4-5,D9-10,J1,J3,R7-8,SW5,U2,U4-5",
     "variants": []
   },
   "sheets": [

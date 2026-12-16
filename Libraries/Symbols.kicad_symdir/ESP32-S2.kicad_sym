@@ -1452,7 +1452,7 @@
 			(pin passive line
 				(at 16.51 -62.23 180)
 				(length 3.81)
-				(name "Pin_40"
+				(name "GND"
 					(effects
 						(font
 							(size 1.27 1.27)
