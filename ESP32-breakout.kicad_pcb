@@ -12625,6 +12625,19 @@
 		(layer "Edge.Cuts")
 		(uuid "070c68db-0158-4d60-9655-eb35ab1ed7b0")
 	)
+	(gr_text "GP16"
+		(locked yes)
+		(at 90.3 132.66175 0)
+		(layer "B.SilkS")
+		(uuid "a9a5fad7-0e63-43f1-9bff-a2f3ee406fb6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom mirror)
+		)
+	)
 	(gr_text "+3.3V OUT"
 		(at 90.657143 86.94175 0)
 		(layer "B.SilkS")
@@ -12841,10 +12854,10 @@
 			(justify left bottom mirror)
 		)
 	)
-	(gr_text "GP16"
-		(at 90.657143 132.66175 0)
+	(gr_text "VIN"
+		(at 90.657143 135.20175 0)
 		(layer "B.SilkS")
-		(uuid "a9a5fad7-0e63-43f1-9bff-a2f3ee406fb6")
+		(uuid "bf2b1e94-a2b1-4f2a-86cf-938ee453e8e8")
 		(effects
 			(font
 				(size 1 1)
@@ -12853,10 +12866,11 @@
 			(justify left bottom mirror)
 		)
 	)
-	(gr_text "VIN"
-		(at 90.657143 135.20175 0)
+	(gr_text "GP17"
+		(locked yes)
+		(at 105.5 132.66175 0)
 		(layer "B.SilkS")
-		(uuid "bf2b1e94-a2b1-4f2a-86cf-938ee453e8e8")
+		(uuid "c2308363-9d53-471f-9c56-de3da0bb2eb5")
 		(effects
 			(font
 				(size 1 1)
@@ -13061,18 +13075,6 @@
 		(at 106 130.12175 0)
 		(layer "B.SilkS")
 		(uuid "19094a2a-1573-4520-9aff-41d79cf8d70a")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify left bottom mirror)
-		)
-	)
-	(gr_text "GP17"
-		(at 106 132.66175 0)
-		(layer "B.SilkS")
-		(uuid "c2308363-9d53-471f-9c56-de3da0bb2eb5")
 		(effects
 			(font
 				(size 1 1)
