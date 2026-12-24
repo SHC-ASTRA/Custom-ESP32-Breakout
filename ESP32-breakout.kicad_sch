@@ -11168,7 +11168,7 @@
 				)
 			)
 		)
-		(property "Footprint" "RDN0011A_TEX"
+		(property "Footprint" "Footprints:RDN0011A_TEX"
 			(at 24.384 0 0)
 			(hide yes)
 			(show_name no)
@@ -12599,7 +12599,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:TSOT-23-8"
+		(property "Footprint" "Footprints:SOT-23-THIN-8_DDF_TEX"
 			(at 49.276 83.058 0)
 			(hide yes)
 			(show_name no)
@@ -14748,7 +14748,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ESP32-S2-MINI-2U-N4:XCVR_ESP32-S2-MINI-2U-N4"
+		(property "Footprint" "Footprints:XCVR_ESP32-S2-MINI-2U-N4"
 			(at 167.64 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -16162,6 +16162,7 @@
 		)
 		(property "Value" "VIN_PIN"
 			(at 217.17 148.5899 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
